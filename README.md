@@ -7,7 +7,6 @@ replay — to tenant-configured endpoints. Backend only.
 - **Live demo:** https://relay-ly0w.onrender.com — Swagger UI at [`/docs`](https://relay-ly0w.onrender.com/docs)
 - **Design rationale:** [DECISIONS.md](./DECISIONS.md)
 - **Deploy guide:** [Hosting](#hosting-free) below
-- **Status / review:** [docs/STATUS.md](./docs/STATUS.md), [docs/STAFF-REVIEW.md](./docs/STAFF-REVIEW.md)
 - **API examples:** [docs/API-EXAMPLES.md](./docs/API-EXAMPLES.md)
 
 ## Architecture
